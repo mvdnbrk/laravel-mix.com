@@ -47,10 +47,10 @@ jobs:
           node-version: 22
 
       - name: Install NPM dependencies
-        run: yarn install
+        run: npm ci
 
       - name: Compile assets
-        run: yarn run production
+        run: npm run production
 
       - name: Execute tests
         run: vendor/bin/phpunit

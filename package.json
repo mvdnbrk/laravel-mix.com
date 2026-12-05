@@ -23,7 +23,7 @@
         "vue": "^3.5.47",
         "vue-loader": "^17.4.2"
     },
-    "resolutions": {
+    "overrides": {
         "webpack": "~5.106.2",
         "webpackbar": "^7.0.0"
     }
