@@ -25,6 +25,7 @@
     },
     "overrides": {
         "webpack": "~5.106.2",
-        "webpackbar": "^7.0.0"
+        "webpackbar": "^7.0.0",
+        "websocket-driver": "^0.8.3"
     }
 }
