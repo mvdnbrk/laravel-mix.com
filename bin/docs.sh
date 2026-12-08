@@ -20,6 +20,6 @@ for v in "${doc_versions[@]}"; do
         (cd "$docs/$v" && git pull)
     else
         echo "Cloning $v..."
-        git clone --single-branch --branch "$v" git@github.com:mvdnbrk/laravel-mix-docs.git "$docs/$v"
+        git clone --single-branch --branch "$v" https://github.com/mvdnbrk/laravel-mix-docs.git "$docs/$v"
     fi;
 done
